@@ -1,0 +1,12 @@
+com\abcfoodzone\productservice\ProductServiceApplication.class
+com\abcfoodzone\productservice\dto\ProductResponse.class
+com\abcfoodzone\productservice\service\ProductService.class
+com\abcfoodzone\productservice\controller\ProductController.class
+com\abcfoodzone\productservice\controller\CategoryController.class
+com\abcfoodzone\productservice\repository\CategoryRepository.class
+com\abcfoodzone\productservice\model\Product.class
+com\abcfoodzone\productservice\dto\ProductRequest.class
+com\abcfoodzone\productservice\config\CorsConfig$1.class
+com\abcfoodzone\productservice\model\Category.class
+com\abcfoodzone\productservice\config\CorsConfig.class
+com\abcfoodzone\productservice\repository\ProductRepository.class

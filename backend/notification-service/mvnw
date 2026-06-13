@@ -1,0 +1,26 @@
+#!/bin/sh
+# Maven Wrapper script for Unix-based systems
+# This script downloads and runs the Maven wrapper
+
+set -euo pipefail
+
+MAVEN_WRAPPER_PROPERTIES=".mvn/wrapper/maven-wrapper.properties"
+
+if [ -f "$MAVEN_WRAPPER_PROPERTIES" ]; then
+    MAVEN_DIST_URL=$(grep "distributionUrl" "$MAVEN_WRAPPER_PROPERTIES" | cut -d'=' -f2-)
+fi
+
+MAVEN_HOME="${HOME}/.m2/wrapper/dists"
+MAVEN_VERSION=$(echo "$MAVEN_DIST_URL" | grep -oP 'apache-maven-\K[0-9.]+')
+MAVEN_DIR="${MAVEN_HOME}/apache-maven-${MAVEN_VERSION}"
+
+if [ ! -d "$MAVEN_DIR" ]; then
+    echo "Downloading Maven ${MAVEN_VERSION}..."
+    mkdir -p "$MAVEN_HOME"
+    TEMP_FILE=$(mktemp)
+    curl -fsSL "$MAVEN_DIST_URL" -o "$TEMP_FILE"
+    unzip -q "$TEMP_FILE" -d "$MAVEN_HOME"
+    rm -f "$TEMP_FILE"
+fi
+
+exec "${MAVEN_DIR}/bin/mvn" "$@"

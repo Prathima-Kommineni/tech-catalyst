@@ -1,0 +1,14 @@
+com\abcfoodzone\orderservice\model\OrderItem.class
+com\abcfoodzone\orderservice\OrderServiceApplication.class
+com\abcfoodzone\orderservice\config\CorsConfig.class
+com\abcfoodzone\orderservice\repository\OrderRepository.class
+com\abcfoodzone\orderservice\dto\OrderRequest.class
+com\abcfoodzone\orderservice\scheduler\OrderScheduler.class
+com\abcfoodzone\orderservice\service\OrderService.class
+com\abcfoodzone\orderservice\dto\OrderItemRequest.class
+com\abcfoodzone\orderservice\repository\OrderItemRepository.class
+com\abcfoodzone\orderservice\config\CorsConfig$1.class
+com\abcfoodzone\orderservice\controller\OrderController.class
+com\abcfoodzone\orderservice\model\OrderStatus.class
+com\abcfoodzone\orderservice\dto\OrderResponse.class
+com\abcfoodzone\orderservice\model\Order.class

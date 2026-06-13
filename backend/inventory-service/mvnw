@@ -1,0 +1,31 @@
+#!/bin/sh
+# Maven Wrapper script for Unix/macOS
+# This script downloads and runs the Maven wrapper
+
+set -e
+
+# Determine the project base directory
+if [ -z "$MAVEN_PROJECTBASEDIR" ]; then
+  MAVEN_PROJECTBASEDIR=$(cd "$(dirname "$0")" && pwd)
+  export MAVEN_PROJECTBASEDIR
+fi
+
+MAVEN_WRAPPER_PROPERTIES="$MAVEN_PROJECTBASEDIR/.mvn/wrapper/maven-wrapper.properties"
+
+if [ -f "$MAVEN_WRAPPER_PROPERTIES" ]; then
+  MAVEN_DIST_URL=$(grep 'distributionUrl' "$MAVEN_WRAPPER_PROPERTIES" | cut -d'=' -f2-)
+fi
+
+MAVEN_HOME="$HOME/.m2/wrapper/dists/apache-maven-3.9.6"
+
+if [ ! -d "$MAVEN_HOME" ]; then
+  echo "Downloading Maven..."
+  mkdir -p "$MAVEN_HOME"
+  curl -fsSL "$MAVEN_DIST_URL" -o "$MAVEN_HOME/maven.zip"
+  unzip -q "$MAVEN_HOME/maven.zip" -d "$MAVEN_HOME"
+  rm "$MAVEN_HOME/maven.zip"
+fi
+
+MAVEN_CMD=$(find "$MAVEN_HOME" -name "mvn" -type f | head -1)
+
+exec "$MAVEN_CMD" "$@"

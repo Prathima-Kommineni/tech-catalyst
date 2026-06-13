@@ -1,0 +1,12 @@
+com\abcfoodzone\authservice\controller\AuthController.class
+com\abcfoodzone\authservice\model\User.class
+com\abcfoodzone\authservice\AuthServiceApplication.class
+com\abcfoodzone\authservice\model\Role.class
+com\abcfoodzone\authservice\config\CorsConfig.class
+com\abcfoodzone\authservice\service\AuthService.class
+com\abcfoodzone\authservice\dto\RegisterRequest.class
+com\abcfoodzone\authservice\dto\AuthResponse.class
+com\abcfoodzone\authservice\security\JwtUtil.class
+com\abcfoodzone\authservice\dto\UserResponse.class
+com\abcfoodzone\authservice\dto\LoginRequest.class
+com\abcfoodzone\authservice\repository\UserRepository.class

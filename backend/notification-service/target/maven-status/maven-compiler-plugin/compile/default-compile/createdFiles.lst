@@ -1,0 +1,10 @@
+com\abcfoodzone\notificationservice\service\NotificationService.class
+com\abcfoodzone\notificationservice\config\CorsConfig$1.class
+com\abcfoodzone\notificationservice\model\NotificationType.class
+com\abcfoodzone\notificationservice\NotificationServiceApplication.class
+com\abcfoodzone\notificationservice\dto\NotificationRequest.class
+com\abcfoodzone\notificationservice\config\CorsConfig.class
+com\abcfoodzone\notificationservice\controller\NotificationController.class
+com\abcfoodzone\notificationservice\model\Notification.class
+com\abcfoodzone\notificationservice\dto\NotificationResponse.class
+com\abcfoodzone\notificationservice\repository\NotificationRepository.class

@@ -1,0 +1,10 @@
+com\abcfoodzone\inventoryservice\controller\InventoryController.class
+com\abcfoodzone\inventoryservice\dto\StockUpdateRequest.class
+com\abcfoodzone\inventoryservice\config\CorsConfig.class
+com\abcfoodzone\inventoryservice\repository\InventoryRepository.class
+com\abcfoodzone\inventoryservice\InventoryServiceApplication.class
+com\abcfoodzone\inventoryservice\config\CorsConfig$1.class
+com\abcfoodzone\inventoryservice\service\InventoryService.class
+com\abcfoodzone\inventoryservice\dto\InventoryResponse.class
+com\abcfoodzone\inventoryservice\model\Inventory.class
+com\abcfoodzone\inventoryservice\dto\InventoryRequest.class

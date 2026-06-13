@@ -1,0 +1,30 @@
+#!/bin/sh
+# Maven Wrapper script for Unix/Linux/macOS
+# This script downloads and runs Maven if not already available
+
+set -euo pipefail
+
+MAVEN_WRAPPER_PROPERTIES=".mvn/wrapper/maven-wrapper.properties"
+
+if [ -f "$MAVEN_WRAPPER_PROPERTIES" ]; then
+    MAVEN_DIST_URL=$(grep "distributionUrl" "$MAVEN_WRAPPER_PROPERTIES" | cut -d'=' -f2-)
+fi
+
+MAVEN_HOME="${HOME}/.m2/wrapper/dists/apache-maven-3.9.6"
+
+if [ ! -d "$MAVEN_HOME" ]; then
+    echo "Downloading Maven..."
+    mkdir -p "$MAVEN_HOME"
+    curl -fsSL "$MAVEN_DIST_URL" -o "$MAVEN_HOME/maven.zip"
+    unzip -qo "$MAVEN_HOME/maven.zip" -d "$MAVEN_HOME"
+    rm "$MAVEN_HOME/maven.zip"
+fi
+
+MAVEN_EXEC=$(find "$MAVEN_HOME" -name "mvn" -type f | head -1)
+
+if [ -z "$MAVEN_EXEC" ]; then
+    echo "Error: Maven executable not found"
+    exit 1
+fi
+
+exec "$MAVEN_EXEC" "$@"
